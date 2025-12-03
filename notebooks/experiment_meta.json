@@ -1,0 +1,19 @@
+{
+  "random_state": 42,
+  "models_trained": [
+    "NaiveBayes",
+    "Logistic",
+    "Logistic_tuned",
+    "RandomForest_tuned"
+  ],
+  "best_lr_params": {
+    "C": 1,
+    "penalty": "l2",
+    "solver": "lbfgs"
+  },
+  "best_rf_params": {
+    "max_depth": null,
+    "min_samples_split": 2,
+    "n_estimators": 300
+  }
+}

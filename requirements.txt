@@ -1,0 +1,12 @@
+pandas>=1.5
+numpy
+matplotlib
+seaborn
+statsmodels
+scikit-learn>=1.4
+pycaret==3.3.2
+joblib
+jupyterlab
+notebook
+scipy
+plotly
